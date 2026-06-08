@@ -1,0 +1,113 @@
+<style>
+*{    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    font-family: Arial, Helvetica, sans-serif;
+     }
+
+.body{
+    background-color: rgb(137, 157, 175);
+}
+.header{
+    background: rgb(183, 228, 115);
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    word-spacing: normal;
+
+}
+.header h1{
+    color:rgb(37, 25, 25);
+    text-decoration: none;
+    margin:0 15px;
+    font-size: 18px;
+    font-size: small;
+
+}
+
+    
+
+nav :hover{ background-color: rgb(216, 147, 18);
+    border-radius: 30px>>;
+    text-align: center;
+
+}
+nav{
+    text-decoration: none;
+    border-spacing: 15px;
+}
+.hero{
+    height: 90vh;
+}
+body{
+    background-image:url('assets/images/WhatsApp Image 2026-05-20 at 13.09.43.jpeg') ;
+    display:flex;
+    justify-content:center;
+    text-align: center;
+    color: white;
+
+}
+.btn{
+    background: orange;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+
+}
+.btn:hover{
+    background: darkorange;
+
+}
+.menu{
+    padding: 60px 20px;
+    text-align: center;
+
+}
+.menu h2{
+    margin-bottom: 30px;
+    font-size: 40px;
+
+}
+.menu-items{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    background: white;
+    width: 250px;
+    border-radius: 10px;
+    
+    box-shadow: 0 4px 10px rgb(140, 133, 104);
+}
+.card h3{
+    margin: 15px 0;
+}
+.card p{
+    padding: 0 15px 20px;
+}
+footer{
+    background: rgb(40, 37, 37);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+
+}
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+</style>
+</head>
+<body>
+
+
+
